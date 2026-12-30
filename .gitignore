@@ -1,0 +1,12 @@
+# 登録した顔、記録、設定は、決して入れない
+data/
+*.dat
+*.csv
+*.bad
+不具合.txt
+動作中.txt
+動作確認.txt
+# 大きい物と、作り直せる物
+models/
+*.zip
+__pycache__/
